@@ -1,0 +1,27 @@
+.benefits {
+  padding: 24px 24px 100px;
+}
+
+.benefits__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+  gap: 20px;
+}
+
+.benefit {
+  padding: 28px;
+  border-top: 1px solid var(--ink);
+}
+
+.benefit__number {
+  margin: 0;
+  font-family: 'Lexend Exa', sans-serif;
+  font-size: 13px;
+  color: var(--bronze-dark);
+}
+
+.benefit__title {
+  margin: 14px 0 8px;
+  font-size: 19px;
+  font-weight: 600;
+}

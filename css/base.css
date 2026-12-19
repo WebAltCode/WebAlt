@@ -1,0 +1,149 @@
+:root {
+  --ink: #121110;
+  --cream: #FAF6F0;
+  --white: #FFFFFF;
+  --bronze: #8A552C;
+  --bronze-hover: #5E3A1E;
+  --bronze-light: #A8703E;
+  --bronze-dark: #7A4A26;
+  --gold: #E2B88C;
+  --text-muted: #5E554C;
+  --text-soft: #6B6158;
+  --text-strong: #3B342E;
+  --border: #EADFD2;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+}
+
+.page {
+  font-family: Inter, system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--cream);
+  overflow: hidden;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--bronze);
+}
+
+a:hover {
+  color: var(--bronze-hover);
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+button:focus-visible,
+summary:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--bronze-light);
+  outline-offset: 2px;
+}
+
+section[id] {
+  scroll-margin-top: 12px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+.eyebrow {
+  margin: 0 0 14px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--bronze-dark);
+}
+
+.section-title {
+  font-family: 'Lexend Exa', sans-serif;
+  font-weight: 500;
+  font-size: clamp(28px, 3.4vw, 42px);
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card-text {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+.text-link {
+  font-weight: 600;
+}
+
+.button {
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.button--dark {
+  background: var(--ink);
+  color: var(--cream);
+  text-decoration: none;
+  padding: 12px 22px;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.button--primary {
+  background: var(--bronze);
+  color: var(--white);
+  text-decoration: none;
+  padding: 16px 30px;
+  font-size: 16px;
+}
+
+.button--outline {
+  border: 1px solid var(--ink);
+  color: var(--ink);
+  text-decoration: none;
+  padding: 15px 28px;
+  font-size: 16px;
+}
+
+.button {
+  transition: transform .2s, box-shadow .2s;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px -14px rgba(60, 35, 15, .55);
+}
+
+.card {
+  transition: transform .25s, box-shadow .25s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 28px 50px -28px rgba(80, 50, 20, .4);
+}
+
+.text-accent {
+  background: linear-gradient(100deg, #6E4220, var(--bronze-light) 50%, var(--bronze-dark));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}

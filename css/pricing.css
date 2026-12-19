@@ -1,0 +1,157 @@
+.pricing {
+  padding: 110px 24px;
+  background: #F3EBE1;
+}
+
+.pricing__head {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 60px;
+}
+
+.pricing__section-title {
+  margin: 0;
+}
+
+.pricing__lead {
+  margin: 18px 0 0;
+  color: var(--text-muted);
+}
+
+.pricing__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+
+.plan {
+  background: var(--white);
+  border: 1px solid #E3D5C4;
+  border-radius: 24px;
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.plan__name {
+  margin: 0;
+  font-family: 'Lexend Exa', sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  letter-spacing: -0.03em;
+}
+
+.plan__description {
+  margin: 6px 0 0;
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+.plan__price {
+  margin: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.plan__prefix {
+  font-size: 15px;
+  color: var(--text-muted);
+}
+
+.plan__amount {
+  font-family: 'Lexend Exa', sans-serif;
+  font-size: 34px;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+}
+
+.plan__features {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 15px;
+  flex: 1;
+}
+
+.plan__feature {
+  display: flex;
+  gap: 10px;
+}
+
+.plan__check {
+  flex: none;
+  margin-top: 3px;
+}
+
+.plan__button--outline {
+  text-align: center;
+  border: 1px solid var(--ink);
+  color: var(--ink);
+  text-decoration: none;
+  padding: 14px;
+}
+
+.plan--featured {
+  background: var(--ink);
+  color: var(--cream);
+  border-radius: 24px;
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  position: relative;
+  box-shadow: 0 40px 70px -40px rgba(40,20,5,.7);
+}
+
+.plan__badge {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  background: linear-gradient(120deg, var(--gold), var(--bronze-light));
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 999px;
+}
+
+.plan__name--featured {
+  margin: 0;
+  font-family: 'Lexend Exa', sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  letter-spacing: -0.03em;
+  color: var(--gold);
+}
+
+.plan__description--featured {
+  margin: 6px 0 0;
+  color: #CFC4B8;
+  font-size: 15px;
+}
+
+.plan__prefix--featured {
+  font-size: 15px;
+  color: #CFC4B8;
+}
+
+.plan__button--light {
+  text-align: center;
+  background: var(--cream);
+  color: var(--ink);
+  text-decoration: none;
+  padding: 14px;
+}
+
+.pricing__note {
+  margin: 28px 0 0;
+  text-align: center;
+  font-size: 15px;
+  color: var(--text-muted);
+}

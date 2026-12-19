@@ -1,0 +1,44 @@
+.footer {
+  padding: 56px 24px 40px;
+}
+
+.footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.logo--small {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo__text--small {
+  font-family: 'Lexend Exa', sans-serif;
+  font-size: 16px;
+}
+
+.logo__accent {
+  font-weight: 500;
+}
+
+.footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  font-size: 14px;
+}
+
+.footer__link {
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.footer__note {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-soft);
+}

@@ -1,0 +1,35 @@
+.process {
+  padding: 110px 24px;
+}
+
+.process__title {
+  margin: 0 0 56px;
+  max-width: 720px;
+}
+
+.process__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 20px;
+}
+
+.step {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 30px;
+}
+
+.step__number {
+  margin: 0;
+  font-family: 'Lexend Exa', sans-serif;
+  font-size: 44px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.step__title {
+  margin: 22px 0 8px;
+  font-size: 19px;
+  font-weight: 600;
+}

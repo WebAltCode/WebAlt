@@ -1,0 +1,50 @@
+.header {
+  position: relative;
+  z-index: 3;
+  border-bottom: 1px solid var(--border);
+}
+
+.nav {
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.logo__text {
+  font-family: 'Lexend Exa', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.logo__accent {
+  font-weight: 500;
+}
+
+.nav__links {
+  display: flex;
+  gap: 32px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.nav__link {
+  color: var(--text-strong);
+  text-decoration: none;
+}
+
+@media (max-width: 860px) {
+  .nav__links {
+    display: none;
+  }
+}
