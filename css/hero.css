@@ -228,3 +228,33 @@
   font-size: 14px;
   font-weight: 500;
 }
+
+.launch-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 0 24px;
+  padding: 8px 18px;
+  background: var(--white);
+  border: 1px solid #D3B391;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.launch-badge:hover {
+  color: var(--bronze);
+}
+
+.launch-badge__dot {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--bronze-light);
+}

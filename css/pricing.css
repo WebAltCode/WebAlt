@@ -155,3 +155,54 @@
   font-size: 15px;
   color: var(--text-muted);
 }
+
+.pricing__offer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: fit-content;
+  max-width: 100%;
+  margin: -24px auto 32px;
+  padding: 10px 22px;
+  background: var(--ink);
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--cream);
+}
+
+.pricing__offer-dot {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+.plan__pricing {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.plan__was {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-soft);
+}
+
+.plan__was--featured {
+  color: #CFC4B8;
+}
+
+.plan__deal {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--bronze);
+}
+
+.plan__deal--featured {
+  color: var(--gold);
+}
