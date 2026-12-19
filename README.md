@@ -17,7 +17,8 @@ Otevři `index.html` v prohlížeči.
 | `css/contact.css` | kontakt a formulář |
 | `css/footer.css` | patička |
 | `js/contact-form.js` | formulář |
-| `assets/logo.svg` | logo |
+| `assets/logo.png` | logo (jen znak, průhledné pozadí) |
+| `assets/favicon.png` | ikona na kartě prohlížeče |
 
 ## Zkontrolovat
 
