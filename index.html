@@ -300,9 +300,11 @@
 </div>
 <div class="contact__card">
 
-<form class="form" action="https://formsubmit.co/webalt@seznam.cz" id="contact-form" method="POST">
-<input name="_subject" type="hidden" value="Nová poptávka z webu WebAlt"/>
-<input autocomplete="off" name="_honey" style="display:none" tabindex="-1" type="text"/>
+<form class="form" action="https://api.web3forms.com/submit" id="contact-form" method="POST">
+<input name="access_key" type="hidden" value="a8352793-19d1-49a3-aea6-463959e844a5"/>
+<input name="subject" type="hidden" value="Nová poptávka z webu WebAlt"/>
+<input name="from_name" type="hidden" value="Web WebAlt"/>
+<input autocomplete="off" name="botcheck" style="display:none" tabindex="-1" type="checkbox"/>
 <div class="form__row">
 <label class="field">Jméno<input class="field__input" name="name" required="" placeholder="Jan Novák" type="text"/></label>
 <label class="field">E-mail<input class="field__input" name="email" required="" placeholder="jan@firma.cz" type="email"/></label>

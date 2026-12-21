@@ -26,6 +26,8 @@ Ceny a termíny v `index.html` jsou návrh. Názvy ukázek jsou prázdné (`proj
 
 ## Formulář
 
-Posílá poptávky přes FormSubmit na webalt@seznam.cz.
+Posílá poptávky přes Web3Forms na váš e-mail.
 
-Po nahrání webu odešlete zkušební poptávku a v e-mailu (i ve spamu) potvrďte aktivaci.
+1. Na https://web3forms.com zadejte e-mail webalt@seznam.cz, přijde vám přístupový klíč.
+2. V `index.html` najděte `SEM-VLOZ-KLIC-Z-WEB3FORMS` a nahraďte ho klíčem.
+3. Nahrajte web a odešlete zkušební poptávku.

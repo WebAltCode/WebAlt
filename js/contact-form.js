@@ -11,13 +11,13 @@ form.addEventListener('submit', async (event) => {
   button.textContent = 'Odesílám…';
 
   try {
-    const response = await fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+    const response = await fetch(form.action, {
       method: 'POST',
       headers: { Accept: 'application/json' },
       body: new FormData(form),
     });
     const result = await response.json();
-    if (!response.ok || String(result.success) !== 'true') throw new Error(result.message);
+    if (!response.ok || !result.success) throw new Error(result.message);
     form.hidden = true;
     success.hidden = false;
   } catch {
