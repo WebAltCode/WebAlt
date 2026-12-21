@@ -26,4 +26,6 @@ Ceny a termíny v `index.html` jsou návrh. Názvy ukázek jsou prázdné (`proj
 
 ## Formulář
 
-Posílá poptávky přes FormSubmit na webalt@seznam.cz. Po nahrání webu odešlete zkušební poptávku a potvrďte aktivační e-mail.
+Posílá poptávky přes FormSubmit na webalt@seznam.cz.
+
+Po nahrání webu odešlete zkušební poptávku a v e-mailu (i ve spamu) potvrďte aktivaci.
