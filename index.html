@@ -4,9 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>WebAlt – moderní weby za férovou cenu</title>
+  <meta name="description" content="Moderní weby na míru pro živnostníky a firmy. Pevná cena předem, hotovo do 14 dní. Prvních 5 webů za poloviční cenu.">
+  <link rel="canonical" href="https://webaltcode.github.io/WebAlt/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:site_name" content="WebAlt">
+  <meta property="og:title" content="WebAlt – moderní weby za férovou cenu">
+  <meta property="og:description" content="Moderní weby na míru pro živnostníky a firmy. Pevná cena předem, hotovo do 14 dní. Prvních 5 webů za poloviční cenu.">
+  <meta property="og:url" content="https://webaltcode.github.io/WebAlt/">
+  <meta property="og:image" content="https://webaltcode.github.io/WebAlt/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo WebAlt">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Lexend+Exa:wght@300;400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/header.css">
   <link rel="stylesheet" href="css/hero.css">
@@ -28,14 +40,16 @@
 <img alt="" height="38" src="assets/logo.png" width="110"/>
 <span class="logo__text">Web<span class="text-accent logo__accent">Alt</span></span>
 </a>
-<div class="nav__links">
+<div class="nav__links" id="nav-links">
 <a class="nav__link" href="#sluzby">Služby</a>
 <a class="nav__link" href="#ukazky">Ukázky</a>
 <a class="nav__link" href="#cenik">Ceník</a>
 <a class="nav__link" href="#postup">Postup</a>
 <a class="nav__link" href="#faq">Otázky</a>
+<a class="nav__link nav__link--mobile" href="#kontakt">Chci web</a>
 </div>
-<a class="button button--dark" href="#kontakt">Chci web</a>
+<a class="button button--dark nav__cta" href="#kontakt">Chci web</a>
+<button aria-controls="nav-links" aria-expanded="false" aria-label="Menu" class="nav__toggle" type="button"><span></span><span></span><span></span></button>
 </nav>
 </header>
 
@@ -312,7 +326,7 @@
 <label class="field">O jaký web máte zájem?<select class="field__input" name="type"><option>Prezentační web</option><option>Landing page</option><option>E-shop</option><option>Redesign starého webu</option><option>Zatím nevím, poraďte mi</option></select></label>
 <label class="field">Zpráva<textarea class="field__input field__input--textarea" name="message" required="" placeholder="Pár vět o vašem podnikání a co od webu čekáte…" rows="4"></textarea></label>
 <button class="button button--primary form__submit" id="contact-submit" type="submit">Odeslat nezávaznou poptávku</button>
-<p class="form__note">Žádný spam. Odpovídáme osobně. Údaje použijeme jen k vyřízení vaší poptávky.</p>
+<p class="form__note">Žádný spam. Odpovídáme osobně. Údaje použijeme jen k vyřízení vaší poptávky. <a class="text-link" href="ochrana-udaju.html">Ochrana osobních údajů</a></p>
 <p class="form__error" hidden id="contact-error">Odeslání se nepovedlo. Napište nám prosím na webalt@seznam.cz.</p>
 </form>
 
@@ -337,12 +351,14 @@
 <a class="footer__link" href="#sluzby">Služby</a>
 <a class="footer__link" href="#cenik">Ceník</a>
 <a class="footer__link" href="#kontakt">Kontakt</a>
+<a class="footer__link" href="ochrana-udaju.html">Ochrana osobních údajů</a>
 </div>
 <p class="footer__note">© 2026 WebAlt</p>
 </div>
 </footer>
 
 </div>
+<script src="js/menu.js"></script>
 <script src="js/contact-form.js"></script>
 </body>
 </html>

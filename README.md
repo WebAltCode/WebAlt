@@ -5,6 +5,12 @@ Otevři `index.html` v prohlížeči.
 | Soubor | Co v něm je |
 |---|---|
 | `index.html` | texty a struktura stránky |
+| `ochrana-udaju.html` | zásady ochrany osobních údajů |
+| `css/fonts.css` | písma |
+| `css/legal.css` | vzhled zásad |
+| `js/menu.js` | menu na mobilu |
+| `assets/fonts/` | soubory písem |
+| `assets/og-image.png` | náhled při sdílení |
 | `css/base.css` | barvy, tlačítka, společné styly |
 | `css/header.css` | horní menu |
 | `css/hero.css` | úvodní sekce |
@@ -20,14 +26,11 @@ Otevři `index.html` v prohlížeči.
 | `assets/logo.png` | logo (jen znak, průhledné pozadí) |
 | `assets/favicon.png` | ikona na kartě prohlížeče |
 
-## Zkontrolovat
+## Doplnit
 
-Ceny a termíny v `index.html` jsou návrh. Názvy ukázek jsou prázdné (`project__name`, `project__type`).
+- Jméno správce v `ochrana-udaju.html`.
+- Po změně domény upravit adresy `canonical`, `og:url` a `og:image` v `index.html`.
 
 ## Formulář
 
-Posílá poptávky přes Web3Forms na váš e-mail.
-
-1. Na https://web3forms.com zadejte e-mail webalt@seznam.cz, přijde vám přístupový klíč.
-2. V `index.html` najděte `SEM-VLOZ-KLIC-Z-WEB3FORMS` a nahraďte ho klíčem.
-3. Nahrajte web a odešlete zkušební poptávku.
+Posílá poptávky přes Web3Forms na webalt@seznam.cz. Klíč je v `index.html`.
