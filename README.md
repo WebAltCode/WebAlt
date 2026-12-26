@@ -33,4 +33,4 @@ Otevři `index.html` v prohlížeči.
 
 ## Formulář
 
-Posílá poptávky přes Web3Forms na webalt@seznam.cz. Klíč je v `index.html`.
+Posílá poptávky přes Formward na webalt@seznam.cz. Adresa formuláře je v `action` v `index.html`, správa na https://formward.eu.

@@ -16,8 +16,7 @@ form.addEventListener('submit', async (event) => {
       headers: { Accept: 'application/json' },
       body: new FormData(form),
     });
-    const result = await response.json();
-    if (!response.ok || !result.success) throw new Error(result.message);
+    if (!response.ok) throw new Error(response.status);
     form.hidden = true;
     success.hidden = false;
   } catch {
